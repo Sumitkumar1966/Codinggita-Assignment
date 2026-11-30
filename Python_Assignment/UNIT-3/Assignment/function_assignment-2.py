@@ -356,3 +356,284 @@ print("Second result:", result_2)
 # 12
 # First result: None
 # Second result: 12
+
+# Q11. Using a Default Argument
+
+def greet(name, message="Welcome"):
+    print(message, name)
+
+
+greet("Rohan")
+greet("Meera", "Good Morning")
+
+# Output:
+# Welcome Rohan
+# Good Morning Meera
+
+
+# Q12. Default Value Is Used Only When an Argument Is Not Supplied
+
+def calculate_bill(units, rate=5):
+    return units * rate
+
+
+print(calculate_bill(10))
+print(calculate_bill(10, 8))
+print(calculate_bill(5))
+
+# Output:
+# 50
+# 80
+# 25
+
+
+# Q13. Multiple Default Parameters
+
+def calculate_salary(basic, bonus=1000, deduction=500):
+    return basic + bonus - deduction
+
+
+print(calculate_salary(20000))
+print(calculate_salary(20000, 3000))
+print(calculate_salary(20000, 3000, 1000))
+
+# Output:
+# 20500
+# 22500
+# 22000
+
+
+# Q14. Default Parameter and Returned Value
+
+def calculate_total(price, quantity=2):
+    total = price * quantity
+    return total
+
+
+amount = calculate_total(150)
+print(amount)
+
+amount = calculate_total(150, 4)
+print(amount)
+
+# Output:
+# 300
+# 600
+
+
+# Q15. Default Parameters with a String
+
+def make_message(name, course="Python", institute="ABC College"):
+    return name + " is learning " + course + " at " + institute
+
+
+print(make_message("Asha"))
+print(make_message("Kabir", "Java"))
+print(make_message("Neha", "C++", "XYZ Institute"))
+
+# Output:
+# Asha is learning Python at ABC College
+# Kabir is learning Java at ABC College
+# Neha is learning C++ at XYZ Institute
+
+
+# Q16. Passing Arguments by Keyword
+
+def student(name, age, course):
+    print(name)
+    print(age)
+    print(course)
+
+
+student(age=18, course="B.Tech", name="Arjun")
+
+# Output:
+# Arjun
+# 18
+# B.Tech
+
+
+# Q17. Keyword Arguments in a Different Order
+
+def calculate(a, b, c):
+    return a + b * c
+
+
+print(calculate(c=4, a=2, b=3))
+print(calculate(b=5, c=2, a=10))
+
+# Output:
+# 14
+# 20
+
+
+# Q18. Keyword Arguments with Return Values
+
+def calculate_amount(price, quantity, discount):
+    total = price * quantity
+    return total - discount
+
+
+amount = calculate_amount(discount=50, quantity=3, price=200)
+print("Payable amount:", amount)
+
+# Output:
+# Payable amount: 550
+
+
+# Q19. Positional Arguments with a Default Parameter
+
+def order(item, quantity=1, price=100):
+    return quantity * price
+
+
+print(order("Pen"))
+print(order("Notebook", 3))
+print(order("Bag", 2, 500))
+
+# Output:
+# 100
+# 300
+# 1000
+
+
+# Q20. Positional and Keyword Arguments Together
+
+def introduce(name, age, city):
+    print(name, "is", age, "years old and lives in", city)
+
+
+introduce("Rahul", city="Ahmedabad", age=19)
+
+# Output:
+# Rahul is 19 years old and lives in Ahmedabad
+
+#Q21
+
+def calculate_sum(a, b):
+    return a + b
+
+num_1 = int(input("Enter first number: "))
+num_2 = input("Enter second number: ")
+
+result = calculate_sum(num_1, num_2)
+print("Sum:", result)
+
+# Q22
+
+def calculate_total(price, quantity):
+    return price * quantity
+
+total = calculate_total(50,4)
+print("Total:", total)
+
+# Q23
+def calculate_square(number):
+    return number * number
+
+result = calculate_square(6)
+print("Square:", result)
+
+# Q24. Wrong Default Argument Placement
+
+def calculate_price(price, quantity=1):
+    return price * quantity
+
+
+print(calculate_price(100))
+print(calculate_price(100, 3))
+
+# Output:
+# 100
+# 300
+
+
+# Q25. Incorrect Keyword Argument Name
+
+def calculate_total(price, quantity):
+    return price * quantity
+
+
+result = calculate_total(price=80, quantity=5)
+print("Total:", result)
+
+# Output:
+# Total: 400
+
+
+# Q26. Positional Argument After a Keyword Argument
+
+def display_student(name, age, course):
+    print("Name:", name)
+    print("Age:", age)
+    print("Course:", course)
+
+
+display_student("Riya", 19, course="B.Tech")
+
+# Output:
+# Name: Riya
+# Age: 19
+# Course: B.Tech
+
+
+# Q27. Incorrect Default Value Calculation
+
+def calculate_bill(amount, tax=5):
+    tax_amount = amount * tax / 100
+    return amount + tax_amount
+
+
+print("Bill:", calculate_bill(1000))
+
+# Output:
+# Bill: 1050.0
+
+
+# Q28. Incorrect Order of Positional Arguments
+
+def calculate_final_price(price, discount):
+    discount_amount = price * discount / 100
+    return price - discount_amount
+
+
+price = 1000
+discount = 10
+
+result = calculate_final_price(price, discount)
+print("Final price:", result)
+
+# Output:
+# Final price: 900.0
+
+
+# Q29. Incorrectly Combining Default and Keyword Arguments
+
+def calculate_delivery(amount, delivery_charge=40):
+    return amount + delivery_charge
+
+
+total = calculate_delivery(amount=500, delivery_charge=60)
+print("Final amount:", total)
+
+# Output:
+# Final amount: 560
+
+
+# Q30. Multiple Returned Values Assigned Incorrectly
+
+def calculate_marks(mark_1, mark_2, mark_3):
+    total = mark_1 + mark_2 + mark_3
+    average = total / 3
+    return total, average
+
+
+total, average = calculate_marks(70, 80, 90)
+
+print("Total:", total)
+print("Average:", average)
+
+# Output:
+# Total: 240
+# Average: 80.0
+
