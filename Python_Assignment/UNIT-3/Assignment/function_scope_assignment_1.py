@@ -345,3 +345,74 @@ add_items(200)
 
 # Q24
 
+def celsius_to_fahrenheit(celsius):
+    fahrenheit = (celsius * 9/5) + 32
+    print("Fahrenheit:", fahrenheit)
+
+
+def fahrenheit_to_celsius(fahrenheit):
+    celsius = (fahrenheit - 32) * 5/9
+    print("Celsius:", celsius)
+
+
+# Calling both functions multiple times
+celsius_to_fahrenheit(0)
+celsius_to_fahrenheit(100)
+celsius_to_fahrenheit(25)
+
+fahrenheit_to_celsius(32)
+fahrenheit_to_celsius(212)
+fahrenheit_to_celsius(98.6)
+
+# Q25
+def find_largest(a, b, c):
+    if a > b and a > c:
+        largest = a
+    elif b > a and b > c:
+        largest = b
+    else:
+        largest = c
+
+    print("Largest:", largest)
+
+find_largest(10, 20, 30)
+find_largest(50, 25, 40)
+find_largest(7, 15, 9)
+
+# Q26
+
+def calculate_salary(basic_salary):
+    hra = basic_salary * 20 / 100
+    travel_allowance = basic_salary * 10 / 100
+    gross_salary = basic_salary + hra + travel_allowance
+
+    print("Basic Salary:", basic_salary)
+    print("HRA:", hra)
+    print("Travel Allowance:", travel_allowance)
+    print("Gross Salary:", gross_salary)
+    print("--------------------")
+
+calculate_salary(20000)
+calculate_salary(30000)
+calculate_salary(40000)
+
+# Q27
+
+attempt_count = 0
+
+def record_attempt():
+    global attempt_count
+    attempt_count = attempt_count + 1
+    print("Attempt:", attempt_count)
+
+record_attempt()
+record_attempt()
+record_attempt()
+record_attempt()
+
+print("Final Attempt Count:", attempt_count)
+# Q28
+
+
+
+
