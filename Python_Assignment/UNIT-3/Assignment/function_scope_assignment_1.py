@@ -274,3 +274,74 @@ outer()
 # Output:
 # Inner: 8
 # Outer: 8
+
+# Q19. Personal Greeting Function
+
+def greet_student():
+    student_name = "Rahul"
+    print("Welcome to Python,", student_name+"!")
+
+greet_student()
+greet_student()
+
+# Q20
+
+def add(a, b):
+    print("Addition:", a+b)
+
+def subtract(a, b):
+    print("Subtraction:", a-b)
+
+def multiply(a, b):
+    print("Multiplication:", a*b)
+
+def divide(a, b):
+    print("Division:", a/b)
+
+add(10, 5)
+subtract(10, 5)
+multiply(10, 5)
+divide(10, 5)
+
+# Q21
+
+def display_result(name, marks):
+    percentage = marks/100*100
+    print("Name:", name)
+    print("Marks:", marks)
+    print("Percentage:", percentage, "%")
+
+display_result("Rahul", 85)
+display_result("Priya", 92)
+display_result("Aman", 78)
+
+
+# Q22. Counter Using a Global Variable
+
+visitor_count = 0
+
+def record_visit():
+    global visitor_count
+    visitor_count += 1
+    print("Visitors:", visitor_count)
+
+record_visit()
+record_visit()
+record_visit()
+record_visit()
+record_visit()
+
+print("Total visitors:", visitor_count)
+# Q23
+total_amount=0
+def add_items(price):
+  global total_amount
+  total_amount+=price
+  print(total_amount)
+add_items(50)
+add_items(100)
+add_items(150)
+add_items(200)
+
+# Q24
+
