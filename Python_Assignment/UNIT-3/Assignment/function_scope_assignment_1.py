@@ -465,6 +465,74 @@ def bank_account():
     withdraw(2000)
 bank_account()
 
+# Q31
+
+def analyze_student(name, m1, m2, m3):
+
+    def calculate_total():
+        total = m1 + m2 + m3
+        print("Total Marks:", total)
+        return total
+
+    def calculate_average():
+        average = calculate_total() / 3
+        print("Average Marks:", average)
+        return average
+
+    def display_report():
+        total = m1 + m2 + m3
+        average = total / 3
+
+        print("\nStudent Name:", name)
+        print("Total Marks:", total)
+        print("Average Marks:", average)
+
+    calculate_total()
+    calculate_average()
+    display_report()
+
+
+analyze_student("Rahul", 85, 90, 80)
+analyze_student("Priya", 75, 88, 92)
+
+# Q32
+
+
+def digital_wallet():
+
+    balance = 5000
+
+    def add_money(amount):
+        nonlocal balance
+        balance = balance + amount
+        print("\nMoney Added:", amount)
+        show_balance()
+
+    def spend_money(amount):
+        nonlocal balance
+
+        if amount <= balance:
+            balance = balance - amount
+            print("\nMoney Spent:", amount)
+        else:
+            print("\nInsufficient Balance!")
+
+        show_balance()
+
+    def show_balance():
+        print("Current Balance:", balance)
+
+    show_balance()
+
+    add_money(1000)
+    add_money(500)
+
+    spend_money(2000)
+    spend_money(1000)
+
+
+digital_wallet()
+
 
 
 
