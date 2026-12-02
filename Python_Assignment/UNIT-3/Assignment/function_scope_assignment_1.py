@@ -413,6 +413,59 @@ record_attempt()
 print("Final Attempt Count:", attempt_count)
 # Q28
 
+def login_system():
+    correct_username = "Sumit"
+    correct_password = "12345"
+
+    def check_credentials(username, password):
+        if username == correct_username and password == correct_password:
+            print("Login successful")
+        else:
+            print("Invalid username or password")
+
+    check_credentials("Sumit", "12345")
+    check_credentials("Rahul", "12345")
+    check_credentials("Sumit", "67890")
+
+
+login_system()
+
+# Q29
+
+def bank_account():
+    balance=3000
+    def show_balance():
+        print("currwnt balance:",balance)
+    show_balance()
+    balance+=3000
+    show_balance()
+bank_account()
+
+# Q30
+
+def bank_account():
+    initial_balance=5000
+    def deposit(amount):
+        nonlocal initial_balance
+        print(" initial balnce:",initial_balance)
+        
+        initial_balance+=amount
+        print("balance:",initial_balance)
+    def withdraw(amount):
+        nonlocal initial_balance
+        print("initial_balance:",initial_balance)
+        
+        if amount<=initial_balance:
+            initial_balance-=amount
+            print("balance:",initial_balance)
+        else:
+            print("insufficent balance")
+    deposit(4000)
+    withdraw(8000)
+    withdraw(2000)
+bank_account()
+
+
 
 
 
