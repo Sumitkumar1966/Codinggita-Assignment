@@ -534,6 +534,89 @@ def digital_wallet():
 digital_wallet()
 
 
+# Q33
+def electricity_bill(name, unit):
+    total = 0
+    surcharge = 0
+    final_bill = 0
+
+    def calculate_charge():
+        nonlocal total
+        if unit <= 100:
+            total = unit * 2
+        elif unit <= 200:
+            total = unit * 3
+        else:
+            total = unit * 5
+
+    def calculate_surcharge():
+        nonlocal surcharge, final_bill
+        surcharge = 0.05 * total
+        final_bill = surcharge + total
+
+    def display_bill():
+        print("name:", name)
+        print("Units:", unit)
+        print("electricity_bill:", total)
+        print("surcharge:", surcharge)
+        print("final bill:", final_bill)
+
+    calculate_charge()
+    calculate_surcharge()
+    display_bill()
+
+
+electricity_bill("Sumit", 10)
+
+
+# Q34
+def place_order(name,a,b,c):
+    subtotal=0
+    dicount=0
+    def calculate_subtotal():
+        nonlocal subtotal
+        subtotal=a+b+c
+    def apply_discount():
+        nonlocal dicount,subtotal
+        if subtotal>=1000:
+            dicount=0.1*subtotal
+    def print_invoice():
+        nonlocal subtotal,dicount
+        print("Nmae:",name)
+        print("subtotal:",subtotal)
+        print("dicount:",dicount)
+        print("Final Amount:",subtotal-dicount)
+    
+    calculate_subtotal()
+    apply_discount()
+    print_invoice()
+place_order("Sumit",400,500,400)
+`
+# Q35
+
+def attendance_tracker(name,total_classes,attended_classes):
+    att_pert=0
+    def mark_attendence():
+        nonlocal attended_classes
+        attended_classes+=1
+    def calculate_percentage():
+        nonlocal total_classes,attended_classes,att_pert
+        att_pert=(attended_classes/total_classes)*100
+    def display_status():
+        nonlocal att_pert,attended_classes
+        print("name:",name)
+        print("attended_classes:",attended_classes)
+        print("total_classes:",total_classes)
+        print("attendance_percentage:",att_pert,"%")
+        if att_pert>=75:
+            print("Eligible")
+        else:
+            print("not eligible")
+    mark_attendence()
+    calculate_percentage()
+    display_status()
+attendance_tracker("Sumit",300,280)
+
 
 
 
