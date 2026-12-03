@@ -50,4 +50,14 @@ it give typeError
 becaue we  are adding no. to none value type
 # Q5
 
+def countdown(n):
+    if n==0:
+        return "Done!"
+    print(n)
+    return countdown(n-1)
+print(countdown(0))
+
+# Q6
+
+
 
