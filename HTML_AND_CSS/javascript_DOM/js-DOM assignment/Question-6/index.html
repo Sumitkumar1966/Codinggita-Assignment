@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 300px;
+            width: 300px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+
+    </div>     
+
+<script>
+    box=document.getElementById("box");
+    document.addEventListener("keydown",function(e){
+        // if (e.code==="Space"){
+        //     let colors = ["red", "blue", "green", "yellow", "pink"];
+
+        //     let color = colors[Math.floor(Math.random()*colors.length)];
+        //     box.style.backgroundColor = color;   
+        // }
+        
+        
+        if (e.code==="Space"){
+            let a=Math.floor(Math.random()*256);
+            let b=Math.floor(Math.random()*256);
+            let c=Math.floor(Math.random()*256);
+
+            let color= `rgb(${a},${b},${c})`;
+            box.style.backgroundColor = color;
+
+        }
+    })
+
+
+
+</script>
+
+    
+</body>
+</html>

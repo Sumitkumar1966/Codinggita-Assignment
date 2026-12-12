@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <script src="index.js"></script> -->
+</head>
+<body>
+    <div id="no">0</div>
+    <button id="inc" type="button">+</button>
+    <button type="button" id="dec">-</button>
+    <button id="reset" type="button">Reset</button>
+    
+
+    
+</body>
+<script>
+    no=document.getElementById("no")
+    inc=document.getElementById("inc");
+    dec=document.getElementById("dec");
+    reset=document.getElementById("reset");
+    
+    let num=0;
+    no.innerHTML=num
+
+    // inc.addEventListner("click",function(){
+    inc.addEventListener("click",function(){
+    num++;
+    no.innerHTML=num
+    if (num>0){
+       no.style.color="green";
+    }else{
+        no.style.color="red"
+    }
+
+
+    })
+    dec.addEventListener("click",function(){
+    num--;
+    no.innerHTML=num
+    if (num>0){
+       no.style.color="green";
+    }else{
+        no.style.color="red"
+    }
+
+
+    })
+    reset.addEventListener("click",function(){
+    num=0;
+    if (num>0){
+        no.style.color="green";
+    }
+    else if (num<0){
+        no.style.color="red";
+    }
+    else{
+        no.style.color="black";
+    }
+
+
+    })
+
+</script>
+</html>
